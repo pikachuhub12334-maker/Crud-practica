@@ -7,7 +7,7 @@
         @vite(['resources/css/app.css', 'resources/js/app.js'])
         <title>@yield('title')</title>
     </head>
-    <body>
+    <body class="dark:bg-gray-900">
         @yield('content')
     </body>
 </html>
